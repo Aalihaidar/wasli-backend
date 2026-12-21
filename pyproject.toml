@@ -13,7 +13,7 @@ dependencies = [
     "drf-spectacular>=0.30.0",
     "drf-spectacular-sidecar>=2026.10.1",
     "drf-standardized-errors[openapi]>=0.16.0",
-    "google-genai>=3.8.0",
+    "google-genai>=3.9.0",
     "gunicorn>=27.0.1",
     "phonenumbers>=9.0.45",
     "pillow>=13.0.0",
@@ -37,7 +37,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "pytest-django>=4.14.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "types-requests>=2.33.0.20261030",
 ]
 
