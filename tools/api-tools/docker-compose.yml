@@ -29,7 +29,7 @@
 
 services:
   oasdiff:
-    image: tufin/oasdiff:v1.44.0@sha256:7e3e566705f9076de86bd02928d24bedeafd09194aece0ff36a9e29385bbe456
+    image: tufin/oasdiff:v1.46.0@sha256:67581554d27e2ea46d16723da327be473d4d5480541f57dabb91fee8a7ae06cf
     working_dir: /w
     volumes:
       - ../..:/w:ro
